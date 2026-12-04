@@ -1,2 +1,2 @@
 # 2025-Food-Waste-Analysis
-Analyzing a one year data on food waste to determine it key indicators 
+Carried out an analysis on a 2025 food waste data using Excel to identify waste patterns, trends, and contributing factors through data visualization. 
